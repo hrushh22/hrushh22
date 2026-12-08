@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img"
+ aria-label="Hrushik Mehta. Machine learning engineer and researcher.">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .car  { animation: car 9s linear -3.2s infinite; }
+  .bike { animation: bike 12s linear -3s infinite; }
+  .ped  { animation: ped 10s linear -3s infinite; }
+  @keyframes car  { from { transform: translate(700px, 131px); } to { transform: translate(1220px, 131px); } }
+  @keyframes bike { from { transform: translate(1220px, 169px); } to { transform: translate(700px, 169px); } }
+  @keyframes ped  { from { transform: translate(968px, 10px); } to { transform: translate(968px, 290px); } }
+  @media (prefers-reduced-motion: reduce) {
+    .car { animation: none; transform: translate(860px, 131px); }
+    .bike { animation: none; transform: translate(1080px, 169px); }
+    .ped { animation: none; transform: translate(968px, 84px); }
+  }
+</style>
+<rect width="1200" height="280" rx="16" fill="#ffffff"/>
+<text x="62" y="98" font-size="58" font-weight="700" fill="#1f2328" letter-spacing="-1">Hrushik Mehta</text>
+<text x="64" y="138" font-size="23" fill="#59636e">Machine learning engineer and researcher</text>
+<text x="64" y="170" font-size="16" fill="#6e7781">MS Big Data Analytics, San Diego State University, class of 2027</text>
+<rect x="64" y="196" width="210" height="32" rx="16" fill="#eef2f6" stroke="#d0d7de"/><text x="169.0" y="217" text-anchor="middle" font-size="14" fill="#59636e">RF modeling at Qualcomm</text><rect x="284" y="196" width="146" height="32" rx="16" fill="#eef2f6" stroke="#d0d7de"/><text x="357.0" y="217" text-anchor="middle" font-size="14" fill="#59636e">Computer vision</text><rect x="440" y="196" width="162" height="32" rx="16" fill="#eef2f6" stroke="#d0d7de"/><text x="521.0" y="217" text-anchor="middle" font-size="14" fill="#59636e">LLM post-training</text>
+
+<rect x="740" y="24" width="436" height="232" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<clipPath id="frame"><rect x="740" y="24" width="436" height="232" rx="14"/></clipPath>
+<g clip-path="url(#frame)">
+  <rect x="740" y="112" width="436" height="76" fill="#e6eaef"/>
+  <line x1="740" y1="150" x2="1176" y2="150" stroke="#8c959f" stroke-width="2" stroke-dasharray="14 12"/>
+  <rect x="940" y="112" width="8" height="76" fill="#8c959f" opacity="0.5"/><rect x="954" y="112" width="8" height="76" fill="#8c959f" opacity="0.5"/><rect x="968" y="112" width="8" height="76" fill="#8c959f" opacity="0.5"/><rect x="982" y="112" width="8" height="76" fill="#8c959f" opacity="0.5"/><rect x="996" y="112" width="8" height="76" fill="#8c959f" opacity="0.5"/>
+  <line x1="760" y1="131" x2="1160" y2="131" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="2 6" opacity="0.6"/>
+  <line x1="1160" y1="169" x2="760" y2="169" stroke="#0969da" stroke-width="1.5" stroke-dasharray="2 6" opacity="0.6"/>
+  <line x1="968" y1="40" x2="968" y2="244" stroke="#9a6700" stroke-width="1.5" stroke-dasharray="2 6" opacity="0.6"/>
+  <g class="car"><rect x="-27.0" y="-13.0" width="54" height="26" rx="3" fill="none" stroke="#1a7f37" stroke-width="2"/><rect x="-27.0" y="-30.0" width="67.2" height="16" rx="3" fill="#1a7f37"/><text x="-23.0" y="-18.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#ffffff">car 0.97</text></g>
+  <g class="bike"><rect x="-15.0" y="-10.0" width="30" height="20" rx="3" fill="none" stroke="#0969da" stroke-width="2"/><rect x="-15.0" y="-27.0" width="74.60000000000001" height="16" rx="3" fill="#0969da"/><text x="-11.0" y="-15.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#ffffff">bike 0.91</text></g>
+  <g class="ped"><rect x="-10.0" y="-14.0" width="20" height="28" rx="3" fill="none" stroke="#9a6700" stroke-width="2"/><rect x="-10.0" y="-31.0" width="67.2" height="16" rx="3" fill="#9a6700"/><text x="-6.0" y="-19.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#ffffff">ped 0.94</text></g>
+</g>
+<text x="756" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7781">frame 18420  ·  tracks 3</text>
+<text x="756" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6e7781">detect + track, drone view</text>
+</svg>
