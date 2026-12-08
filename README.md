@@ -19,7 +19,7 @@ What ties it together: I like problems where a model gets checked against someth
 <table>
   <tr>
     <td align="center" width="25%"><h3>-42.69 dB</h3>NMSE with 8,448 parameters<br><sub>Qualcomm RF amplifier model</sub></td>
-    <td align="center" width="25%"><h3>6</h3>publications<br><sub>including ICDAR 2025 (CORE A)</sub></td>
+    <td align="center" width="25%"><h3>6</h3>publications<br><sub>including ICDAR&nbsp;2025 (CORE&nbsp;A)</sub></td>
     <td align="center" width="25%"><h3>4</h3>hackathon awards<br><sub>2023 to 2026</sub></td>
     <td align="center" width="25%"><h3>10,000+</h3>road-user interactions<br><sub>tracked from drone video</sub></td>
   </tr>
