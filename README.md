@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://hrushh22.github.io/Hrushik-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-hrushh22.github.io-0969da?style=flat-square" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/hrushik-mehta-668a9221b/"><img src="https://img.shields.io/badge/LinkedIn-hrushik--mehta-0a66c2?style=flat-square" alt="LinkedIn"></a>
-  <a href="https://scholar.google.com/citations?user=kSepaYwAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-6_papers-4285f4?style=flat-square" alt="Google Scholar"></a>
+  <a href="https://scholar.google.com/citations?user=kSepaYwAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-publications-4285f4?style=flat-square" alt="Google Scholar"></a>
   <a href="mailto:mehtahrushik1@gmail.com"><img src="https://img.shields.io/badge/Email-mehtahrushik1%40gmail.com-1f2328?style=flat-square" alt="Email"></a>
 </p>
 
@@ -19,7 +19,7 @@ What ties it together: I like problems where a model gets checked against someth
 <table>
   <tr>
     <td align="center" width="25%"><h3>-42.69 dB</h3>NMSE with 8,448 parameters<br><sub>Qualcomm RF amplifier model</sub></td>
-    <td align="center" width="25%"><h3>6</h3>publications<br><sub>including ICDAR&nbsp;2025 (CORE&nbsp;A)</sub></td>
+    <td align="center" width="25%"><h3>5</h3>publications<br><sub>including ICDAR&nbsp;2025 (CORE&nbsp;A)</sub></td>
     <td align="center" width="25%"><h3>4</h3>hackathon awards<br><sub>2023 to 2026</sub></td>
     <td align="center" width="25%"><h3>10,000+</h3>road-user interactions<br><sub>tracked from drone video</sub></td>
   </tr>
@@ -105,7 +105,6 @@ What ties it together: I like problems where a model gets checked against someth
 - **Smart Bins, Smarter Cities: IoT-Driven Waste Collection with Real-Time Sensing and Methane Mapping.** **H. Mehta**, V. Deriya, D. Sankhe, P. Kanani, G. Pandya, V. Shelke. *Mathematical Modelling of Engineering Problems* 12(6), 2025. [Paper](https://www.iieta.org/journals/mmep/paper/10.18280/mmep.120626)
 - **BotLand: Tailoring LLaMA Language Model for Customised Chat.** A. Shah, Y. Shah, **H. Mehta**, D. Panchal, S. Dhekane. *Grenze International Journal of Engineering and Technology* 11, 2025.
 - **Benchmarking Large Language Models: A Comprehensive Comparison of Architectures and Their Implications.** A. Shah, Y. Shah, **H. Mehta**, D. Panchal, N. Patil, D. Patil. *Congress on Smart Computing Technologies 2024*, pp. 615-634. [Paper](https://link.springer.com/chapter/10.1007/978-981-96-6250-0_42)
-- **Portable Anthrax Detection System (PADS).** M. Mattiucci, P. Shetty, N. Mehta, R. Weisbein, **H. Mehta**, K. Pourrezaei, et al. Drexel University, School of Biomedical Engineering, Science and Health Systems.
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=kSepaYwAAAAJ).
 
