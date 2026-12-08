@@ -14,7 +14,7 @@ I'm a graduate student at San Diego State University (MS Big Data Analytics, May
 
 What ties it together: I like problems where a model gets checked against something real, whether that's a circuit simulator, labeled video or a quote on a scanned page.
 
-**Looking for full-time roles in ML engineering, applied AI and computer vision, starting 2027.**
+**Open to full-time roles starting 2027 in ML engineering, deep learning and applied AI, including forward deployed roles where I build next to the people who use the model.**
 
 <table>
   <tr>
