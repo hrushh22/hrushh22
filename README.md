@@ -52,6 +52,7 @@ What ties it together: I like problems where a model gets checked against someth
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hrushh22/CaseTune">CaseTune</a></h3>
       <p>The model behind ClearCase's extraction step, small enough to run on a firm's own hardware. Qwen3 1.7B and 4B get supervised fine-tuning, then GRPO with a reward a program can check: the value is right, the quote is on the page, and the quote states the value. Tested on document templates the model never saw in training, with case-level bootstrap confidence intervals.</p>
+      <p><b>So far:</b> SFT lifts Qwen3 1.7B to 0.837 grounded F1 on unseen templates, up from 0.547 for the untrained 4B, and every quote it gives on case files is on the cited source. GRPO is training.</p>
       <p><sub>PyTorch · TRL · QLoRA · GRPO · vLLM · DVC · MLflow</sub></p>
       <p><a href="https://hrushh22.github.io/CaseTune/">Results explorer</a> · <a href="https://github.com/hrushh22/CaseTune">Code</a> · in progress</p>
     </td>
