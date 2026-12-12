@@ -123,7 +123,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=kSepaYwA
 ## Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,ros,fastapi,flask,react,nextjs,ts,docker,kubernetes,aws,githubactions,postgres,mongodb,redis,linux,git,huggingface,jupyter&perline=11" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, ROS, FastAPI, Flask, React, Next.js, TypeScript, Docker, Kubernetes, AWS, GitHub Actions, PostgreSQL, MongoDB, Redis, Linux, Git, Hugging Face, Jupyter">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,ros,fastapi,flask,react,nextjs,ts,docker,kubernetes,aws,githubactions,postgres,mongodb,redis,linux,git,grafana,anaconda&perline=11" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, ROS, FastAPI, Flask, React, Next.js, TypeScript, Docker, Kubernetes, AWS, GitHub Actions, PostgreSQL, MongoDB, Redis, Linux, Git, Grafana, Anaconda">
 </p>
 
 Also: Hugging Face Transformers, TRL, PEFT and LoRA, vLLM, TensorRT-LLM, YOLO, Whisper, FAISS, ONNX Runtime, LangGraph, MCP, MLflow, DVC, Neo4j, CUDA, Nsight.
