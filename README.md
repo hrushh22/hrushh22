@@ -27,7 +27,6 @@ What ties it together: I like problems where a model gets checked against someth
 
 ## Right now
 
-- Post-training small open models with GRPO to extract facts with an exact supporting quote ([CaseTune](https://github.com/hrushh22/CaseTune))
 - Leading computer vision for a campus traffic safety study at SDSU STAR Lab
 - Teaching assistant for CS 559, graduate Machine Learning
 
@@ -52,9 +51,9 @@ What ties it together: I like problems where a model gets checked against someth
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hrushh22/CaseTune">CaseTune</a></h3>
       <p>The model behind ClearCase's extraction step, small enough to run on a firm's own hardware. Qwen3 1.7B and 4B get supervised fine-tuning, then GRPO with a reward a program can check: the value is right, the quote is on the page, and the quote states the value. Tested on document templates the model never saw in training, with case-level bootstrap confidence intervals.</p>
-      <p><b>So far:</b> SFT lifts Qwen3 1.7B to 0.837 grounded F1 on unseen templates, up from 0.547 for the untrained 4B, and every quote it gives on case files is on the cited source. GRPO is training.</p>
+      <p>SFT lifts Qwen3 1.7B to 0.837 grounded F1 on unseen templates (untrained 4B: 0.547). GRPO adds +0.010 on top; the best result is 1.7B + SFT + GRPO at 0.847. The 4B with GRPO reaches 0.835. Every quote on case files is on the cited source; 99.7% of answers are valid JSON. Ablation: removing the grounding reward makes no difference — the format reward alone drives citation.</p>
       <p><sub>PyTorch · TRL · QLoRA · GRPO · vLLM · DVC · MLflow</sub></p>
-      <p><a href="https://hrushh22.github.io/CaseTune/">Results explorer</a> · <a href="https://github.com/hrushh22/CaseTune">Code</a> · in progress</p>
+      <p><a href="https://hrushh22.github.io/CaseTune/">Results explorer</a> · <a href="https://github.com/hrushh22/CaseTune">Code</a></p>
     </td>
   </tr>
 </table>
