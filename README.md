@@ -35,6 +35,18 @@ What ties it together: I like problems where a model gets checked against someth
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/nextplay-pipeline.svg" width="100%" alt="nextplay pipeline: user history flows through a two-tower encoder, FAISS ANN retrieval and DCN-v2 ranker to produce top-10 recommendations">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hrushh22/Nextplay">nextplay</a> <sup><sub>in progress</sub></sup></h3>
+      <p>A full recommender-system research stack trained on Amazon Reviews 2023. A two-tower encoder retrieves up to 200 candidates from 1.6&nbsp;M items in under 0.1&nbsp;ms (HNSW, recall@100&nbsp;&#8805;&nbsp;94%), a DCN-v2 cross-network ranker scores them with 16 features, and the whole forward pass runs in-browser with ONNX Runtime. TIGER semantic-ID generative retrieval and SASRec sequential baselines complete a pre-registered Q1/Q2 comparison with a held-out A/B replay.</p>
+      <p>Validation window: two-stage NDCG@10 <strong>0.034</strong>, +52% over SASRec. Test-window and holdout results finishing now.</p>
+      <p><sub>PyTorch &middot; FAISS &middot; ONNX Runtime Web &middot; Amazon Reviews 2023</sub></p>
+      <p><a href="https://github.com/hrushh22/Nextplay">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://hrushh22.github.io/ClearCase/"><img src="https://raw.githubusercontent.com/hrushh22/ClearCase/main/docs/demo.gif" width="100%" alt="ClearCase demo: a case dashboard where every number links to the page it came from"></a>
     </td>
     <td width="50%" valign="top">

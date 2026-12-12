@@ -1,0 +1,142 @@
+<svg viewBox="0 0 500 265" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+
+  <!-- Background -->
+  <rect width="500" height="265" rx="10" fill="#0d1117"/>
+
+  <!-- Title -->
+  <text x="250" y="26" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="12" fill="#e6edf3" font-weight="600" letter-spacing="0.3">
+    nextplay — recommender pipeline
+  </text>
+  <text x="250" y="43" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8.5" fill="#484f58">
+    Amazon Reviews 2023 · Video Games + 1.6 M Electronics items
+  </text>
+
+  <!-- ── Box 1: User History ── -->
+  <rect x="12" y="58" width="108" height="128" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="66" y="75" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="9" fill="#8b949e">User History</text>
+  <rect x="22" y="83"  width="88" height="13" rx="3" fill="#1f6feb" opacity="0.75"/>
+  <rect x="22" y="101" width="88" height="13" rx="3" fill="#238636" opacity="0.75"/>
+  <rect x="22" y="119" width="88" height="13" rx="3" fill="#9e6a03" opacity="0.75"/>
+  <rect x="22" y="137" width="88" height="13" rx="3" fill="#8957e5" opacity="0.75"/>
+  <rect x="22" y="155" width="88" height="13" rx="3" fill="#b62324" opacity="0.75"/>
+
+  <!-- ── Arrow 1 ── -->
+  <defs>
+    <marker id="ah" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 1,6 3.5,0 6" fill="#30363d"/>
+    </marker>
+  </defs>
+  <line x1="120" y1="122" x2="148" y2="122" stroke="#30363d" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <!-- ── Box 2: Retrieve ── -->
+  <rect x="152" y="58" width="140" height="128" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="222" y="75" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="9" fill="#8b949e">Retrieve</text>
+  <text x="222" y="96" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="9" fill="#58a6ff">Two-Tower  ·  64-dim</text>
+  <line x1="172" y1="103" x2="272" y2="103" stroke="#21262d" stroke-width="1"/>
+  <text x="222" y="118" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="9" fill="#58a6ff">FAISS HNSW ANN</text>
+  <text x="222" y="133" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">1.6 M → top 200</text>
+  <text x="222" y="150" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">recall@100 ≥ 94%</text>
+  <text x="222" y="167" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">&lt; 0.1 ms per query</text>
+
+  <!-- ── Arrow 2 ── -->
+  <line x1="292" y1="122" x2="320" y2="122" stroke="#30363d" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <!-- ── Box 3: Rank ── -->
+  <rect x="324" y="58" width="164" height="128" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="406" y="75" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="9" fill="#8b949e">Rank</text>
+  <text x="406" y="96" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="9" fill="#58a6ff">DCN-v2 cross-network</text>
+  <text x="406" y="111" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">16 features · calibrated</text>
+  <!-- Ranked results -->
+  <rect x="334" y="121" width="144" height="10" rx="2" fill="#1f6feb" opacity="0.4"/>
+  <rect x="334" y="135" width="130" height="10" rx="2" fill="#1f6feb" opacity="0.3"/>
+  <rect x="334" y="149" width="115" height="10" rx="2" fill="#1f6feb" opacity="0.2"/>
+  <text x="338" y="130" font-family="ui-monospace" font-size="7" fill="#58a6ff">1.</text>
+  <text x="338" y="144" font-family="ui-monospace" font-size="7" fill="#58a6ff">2.</text>
+  <text x="338" y="158" font-family="ui-monospace" font-size="7" fill="#58a6ff">3.</text>
+  <text x="406" y="175" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">runs in-browser · ONNX</text>
+
+  <!-- ── Animated data-flow dots ── -->
+  <path id="fp" d="M120,122 L152,122 L292,122 L324,122 L488,122" fill="none"/>
+
+  <circle r="4.5" fill="#58a6ff" opacity="0">
+    <animateMotion dur="2.8s" repeatCount="indefinite" begin="0s">
+      <mpath xlink:href="#fp"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;0.9;0.9;0.9;0" keyTimes="0;0.05;0.5;0.9;1"
+             dur="2.8s" repeatCount="indefinite" begin="0s"/>
+  </circle>
+  <circle r="4.5" fill="#58a6ff" opacity="0">
+    <animateMotion dur="2.8s" repeatCount="indefinite" begin="0.95s">
+      <mpath xlink:href="#fp"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;0.9;0.9;0.9;0" keyTimes="0;0.05;0.5;0.9;1"
+             dur="2.8s" repeatCount="indefinite" begin="0.95s"/>
+  </circle>
+  <circle r="4.5" fill="#58a6ff" opacity="0">
+    <animateMotion dur="2.8s" repeatCount="indefinite" begin="1.9s">
+      <mpath xlink:href="#fp"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;0.9;0.9;0.9;0" keyTimes="0;0.05;0.5;0.9;1"
+             dur="2.8s" repeatCount="indefinite" begin="1.9s"/>
+  </circle>
+
+  <!-- ── Metric strip ── -->
+  <line x1="12" y1="202" x2="488" y2="202" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Metric 1 -->
+  <text x="100" y="222" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="18" fill="#3fb950" font-weight="700">0.034</text>
+  <text x="100" y="237" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">NDCG@10 · two-stage val</text>
+
+  <!-- Divider -->
+  <line x1="210" y1="206" x2="210" y2="250" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Metric 2 -->
+  <text x="300" y="222" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="18" fill="#3fb950" font-weight="700">+52%</text>
+  <text x="300" y="237" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">over SASRec baseline</text>
+
+  <!-- Divider -->
+  <line x1="390" y1="206" x2="390" y2="250" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Metric 3 -->
+  <text x="441" y="222" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="18" fill="#3fb950" font-weight="700">1.6M</text>
+  <text x="441" y="237" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,monospace"
+        font-size="8" fill="#484f58">items · Electronics scale</text>
+
+</svg>
