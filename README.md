@@ -73,18 +73,26 @@ What ties it together: I like problems where a model gets checked against someth
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hrushh22/LabMate"><img src="assets/card-labmate.svg" width="100%" alt="LabMate: Best Proposal, Snapdragon Multiverse Hackathon 2026"></a>
+      <h4><a href="https://github.com/hrushh22/LabMate">LabMate</a></h4>
+      <sub>Best Proposal, Snapdragon Multiverse Hackathon 2026</sub>
+      <p>An incident commander for hardware labs that links bench telemetry to CI failures. Four agents detect, investigate with retrieval over past incidents, respond and recover. Its anomaly detector is an Isolation Forest I wrote in plain NumPy so it could run on an Arduino UNO Q.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach"><img src="assets/card-preppal.svg" width="100%" alt="PrepPal: 1st Place, AWS x Cal Poly AI Hackathon 2025"></a>
+      <h4><a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach">PrepPal</a></h4>
+      <sub>1st place, AWS x Cal Poly AI Hackathon 2025</sub>
+      <p>A mock interview coach. Questions come from the candidate's resume and the job post, a vision model on AWS Bedrock reviews body language from the webcam every 5 seconds, and Amazon Polly reads the questions aloud.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hrushh22/ScholarStack"><img src="assets/card-scholarstack.svg" width="100%" alt="ScholarStack: SDSU graduate project"></a>
+      <h4><a href="https://github.com/hrushh22/ScholarStack">ScholarStack</a></h4>
+      <sub>SDSU graduate course project</sub>
+      <p>Turns a job posting into a reference resume with cited sources, using retrieval over 27,000 resume chunks and O*NET occupation profiles. Scored on precision@k and groundedness against TF-IDF and LLM-only baselines.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AdithKadam/VoiceLink"><img src="assets/card-voicelink.svg" width="100%" alt="VoiceLink: Most Innovative, Big Data Hackathon San Diego 2025"></a>
+      <h4><a href="https://github.com/AdithKadam/VoiceLink">VoiceLink</a></h4>
+      <sub>Most Innovative, Big Data Hackathon San Diego 2025</sub>
+      <p>A voice assistant for people experiencing homelessness. One spoken request returns five nearby shelters, food banks or clinics with addresses, hours and phone numbers. No app or account needed.</p>
     </td>
   </tr>
 </table>
@@ -115,9 +123,9 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=kSepaYwA
 ## Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,ros,fastapi,flask,react,nextjs,ts,docker,kubernetes,aws,githubactions,postgres,mongodb,redis,linux,git&perline=10" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, ROS, FastAPI, Flask, React, Next.js, TypeScript, Docker, Kubernetes, AWS, GitHub Actions, PostgreSQL, MongoDB, Redis, Linux, Git">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,ros,fastapi,flask,react,nextjs,ts,docker,kubernetes,aws,githubactions,postgres,mongodb,redis,linux,git,huggingface,jupyter&perline=11" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, ROS, FastAPI, Flask, React, Next.js, TypeScript, Docker, Kubernetes, AWS, GitHub Actions, PostgreSQL, MongoDB, Redis, Linux, Git, Hugging Face, Jupyter">
 </p>
 
-Also: Hugging Face Transformers, TRL, PEFT and LoRA, vLLM, TensorRT-LLM, YOLO, Whisper, LangGraph, MCP, MLflow, DVC, Neo4j, CUDA, Nsight.
+Also: Hugging Face Transformers, TRL, PEFT and LoRA, vLLM, TensorRT-LLM, YOLO, Whisper, FAISS, ONNX Runtime, LangGraph, MCP, MLflow, DVC, Neo4j, CUDA, Nsight.
 
 <sub>San Diego, CA. B.Tech in Artificial Intelligence and Data Science, University of Mumbai, 2025.</sub>
