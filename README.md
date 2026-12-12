@@ -51,7 +51,7 @@ What ties it together: I like problems where a model gets checked against someth
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hrushh22/CaseTune">CaseTune</a></h3>
       <p>The model behind ClearCase's extraction step, small enough to run on a firm's own hardware. Qwen3 1.7B and 4B get supervised fine-tuning, then GRPO with a reward a program can check: the value is right, the quote is on the page, and the quote states the value. Tested on document templates the model never saw in training, with case-level bootstrap confidence intervals.</p>
-      <p>SFT lifts Qwen3 1.7B to 0.837 grounded F1 on unseen templates (untrained 4B: 0.547). GRPO adds +0.010 on top; the best result is 1.7B + SFT + GRPO at 0.847. The 4B with GRPO reaches 0.835. Every quote on case files is on the cited source; 99.7% of answers are valid JSON. Ablation: removing the grounding reward makes no difference — the format reward alone drives citation.</p>
+      <p>SFT takes Qwen3 1.7B from 0.547 to 0.837 grounded F1 on unseen templates. GRPO brings that to 0.847; on case files every quote is on the page it cites and 99.7% of outputs parse as valid JSON. The 4B trained the same way reaches 0.835. Removing the grounding reward from GRPO made no measurable difference.</p>
       <p><sub>PyTorch · TRL · QLoRA · GRPO · vLLM · DVC · MLflow</sub></p>
       <p><a href="https://hrushh22.github.io/CaseTune/">Results explorer</a> · <a href="https://github.com/hrushh22/CaseTune">Code</a></p>
     </td>
