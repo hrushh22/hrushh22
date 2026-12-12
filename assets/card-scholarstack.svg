@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 130" width="100%">
+  <defs>
+    <pattern id="g" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.65" fill="#21262D"/>
+    </pattern>
+  </defs>
+  <rect width="460" height="130" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="1" width="458" height="3" rx="1" fill="#58A6FF"/>
+  <rect x="1" y="24" width="458" height="105" fill="url(#g)"/>
+
+  <rect width="460" height="24" rx="8" fill="#161B22"/>
+  <rect y="14" width="460" height="10" fill="#161B22"/>
+  <text x="15" y="17" font-size="7.5" fill="#58A6FF" font-weight="700" letter-spacing="0.8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">SDSU GRADUATE COURSE PROJECT</text>
+  <circle cx="442" cy="12" r="3.5" fill="#58A6FF"/>
+
+  <line x1="15" y1="28" x2="445" y2="28" stroke="#21262D" stroke-width="0.5"/>
+  <text x="15" y="43" font-size="13" fill="#E6EDF3" font-weight="700" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">ScholarStack</text>
+  <text x="15" y="59" font-size="9.5" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">Turns a job posting into a reference resume with cited</text>
+  <text x="15" y="72" font-size="9.5" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">sources. Retrieval over 27,000 chunks and O*NET profiles.</text>
+  <text x="15" y="85" font-size="9.5" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">Scored on precision@k and groundedness vs. TF-IDF baseline.</text>
+
+  <rect x="15" y="98" width="72" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="51" y="111" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">27K chunks</text>
+  <rect x="93" y="98" width="36" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="111" y="111" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">RAG</text>
+  <rect x="135" y="98" width="44" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="157" y="111" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">O*NET</text>
+  <rect x="185" y="98" width="80" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="225" y="111" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">precision@k</text>
+</svg>

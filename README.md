@@ -58,8 +58,7 @@ What ties it together: I like problems where a model gets checked against someth
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hrushh22.github.io/CaseTune/"><img src="assets/casetune-explorer.png" width="100%" alt="CaseTune results explorer: a scanned bill next to the facts a model extracted, each marked grounded or wrong"></a>
-      <img src="assets/casetune-results.svg" width="100%" alt="Animated bar chart: grounded F1 scores by model on unseen templates">
+      <a href="https://hrushh22.github.io/CaseTune/"><img src="assets/card-casetune.svg" width="100%" alt="CaseTune: pipeline and F1 results card"></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hrushh22/CaseTune">CaseTune</a></h3>
@@ -74,26 +73,18 @@ What ties it together: I like problems where a model gets checked against someth
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hrushh22/LabMate">LabMate</a></h4>
-      <sub>Best Proposal, Snapdragon Multiverse Hackathon 2026</sub>
-      <p>An incident commander for hardware labs that links bench telemetry to CI failures. Four agents detect, investigate with retrieval over past incidents, respond and recover. Its anomaly detector is an Isolation Forest I wrote in plain NumPy so it could run on an Arduino UNO Q.</p>
+      <a href="https://github.com/hrushh22/LabMate"><img src="assets/card-labmate.svg" width="100%" alt="LabMate: Best Proposal, Snapdragon Multiverse Hackathon 2026"></a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach">PrepPal</a></h4>
-      <sub>1st place, AWS x Cal Poly AI Hackathon 2025</sub>
-      <p>A mock interview coach. Questions come from the candidate's resume and the job post, a vision model on AWS Bedrock reviews body language from the webcam every 5 seconds, and Amazon Polly reads the questions aloud.</p>
+      <a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach"><img src="assets/card-preppal.svg" width="100%" alt="PrepPal: 1st Place, AWS x Cal Poly AI Hackathon 2025"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hrushh22/ScholarStack">ScholarStack</a></h4>
-      <sub>SDSU graduate course project</sub>
-      <p>Turns a job posting into a reference resume with cited sources, using retrieval over 27,000 resume chunks and O*NET occupation profiles. Scored on precision@k and groundedness against TF-IDF and LLM-only baselines.</p>
+      <a href="https://github.com/hrushh22/ScholarStack"><img src="assets/card-scholarstack.svg" width="100%" alt="ScholarStack: SDSU graduate project"></a>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/AdithKadam/VoiceLink">VoiceLink</a></h4>
-      <sub>Most Innovative, Big Data Hackathon San Diego 2025</sub>
-      <p>A voice assistant for people experiencing homelessness. One spoken request returns five nearby shelters, food banks or clinics with addresses, hours and phone numbers. No app or account needed.</p>
+      <a href="https://github.com/AdithKadam/VoiceLink"><img src="assets/card-voicelink.svg" width="100%" alt="VoiceLink: Most Innovative, Big Data Hackathon San Diego 2025"></a>
     </td>
   </tr>
 </table>
