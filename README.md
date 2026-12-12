@@ -59,6 +59,7 @@ What ties it together: I like problems where a model gets checked against someth
   <tr>
     <td width="50%" valign="top">
       <a href="https://hrushh22.github.io/CaseTune/"><img src="assets/casetune-explorer.png" width="100%" alt="CaseTune results explorer: a scanned bill next to the facts a model extracted, each marked grounded or wrong"></a>
+      <img src="assets/casetune-results.svg" width="100%" alt="Animated bar chart: grounded F1 scores by model on unseen templates">
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hrushh22/CaseTune">CaseTune</a></h3>
