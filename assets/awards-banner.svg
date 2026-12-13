@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 78" width="100%">
+  <defs>
+    <!-- pulsing gold glow -->
+    <filter id="fg" x="-40%" y="-120%" width="180%" height="340%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b">
+        <animate attributeName="stdDeviation" values="2;5;2" dur="2.8s" repeatCount="indefinite"/>
+      </feGaussianBlur>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- pulsing blue glow -->
+    <filter id="fb" x="-40%" y="-120%" width="180%" height="340%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b">
+        <animate attributeName="stdDeviation" values="2;5;2" dur="2.8s" repeatCount="indefinite" begin="0.7s"/>
+      </feGaussianBlur>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- pulsing silver glow -->
+    <filter id="fs" x="-40%" y="-120%" width="180%" height="340%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="b">
+        <animate attributeName="stdDeviation" values="1;3.5;1" dur="3.2s" repeatCount="indefinite" begin="1.4s"/>
+      </feGaussianBlur>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- shimmer sweep gradient -->
+    <linearGradient id="sh" x1="0" x2="1">
+      <stop offset="0%"   stop-color="white" stop-opacity="0"/>
+      <stop offset="45%"  stop-color="white" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="white" stop-opacity="0.07"/>
+      <stop offset="55%"  stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <!-- top accent gradient -->
+    <linearGradient id="tb" x1="0" x2="1">
+      <stop offset="0%"   stop-color="#FFD700" stop-opacity="0"/>
+      <stop offset="20%"  stop-color="#FFD700" stop-opacity="0.8"/>
+      <stop offset="50%"  stop-color="#FFD700" stop-opacity="0.5"/>
+      <stop offset="75%"  stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cl"><rect width="840" height="78" rx="10"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="840" height="78" rx="10" fill="#07070F"/>
+
+  <!-- top + bottom accent lines -->
+  <rect y="0"  width="840" height="2" rx="1" fill="url(#tb)"/>
+  <rect y="76" width="840" height="2" rx="1" fill="url(#tb)"/>
+
+  <!-- shimmer sweep -->
+  <rect x="-420" width="420" height="78" fill="url(#sh)" clip-path="url(#cl)">
+    <animate attributeName="x" values="-420;840" dur="4s" repeatCount="indefinite" begin="0.5s"/>
+  </rect>
+
+  <!-- vertical separators -->
+  <line x1="168" y1="14" x2="168" y2="64" stroke="#1A1A28" stroke-width="1"/>
+  <line x1="336" y1="14" x2="336" y2="64" stroke="#1A1A28" stroke-width="1"/>
+  <line x1="504" y1="14" x2="504" y2="64" stroke="#1A1A28" stroke-width="1"/>
+  <line x1="672" y1="14" x2="672" y2="64" stroke="#1A1A28" stroke-width="1"/>
+
+  <!-- ── ITEM 1: Best Proposal ── -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.1s" fill="freeze"/>
+    <text x="84" y="37" text-anchor="middle" font-size="13" font-weight="800"
+          fill="#FFD700" font-family="ui-monospace,SFMono-Regular,Consolas,monospace"
+          filter="url(#fg)">★ BEST PROPOSAL</text>
+    <text x="84" y="57" text-anchor="middle" font-size="8.5"
+          fill="#484860" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">Snapdragon Multiverse '26</text>
+  </g>
+
+  <!-- ── ITEM 2: 1st Place ── -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.3s" fill="freeze"/>
+    <text x="252" y="37" text-anchor="middle" font-size="13" font-weight="800"
+          fill="#FFD700" font-family="ui-monospace,SFMono-Regular,Consolas,monospace"
+          filter="url(#fg)">★ 1ST PLACE</text>
+    <text x="252" y="57" text-anchor="middle" font-size="8.5"
+          fill="#484860" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">AWS AI Hackathon '25</text>
+  </g>
+
+  <!-- ── ITEM 3: Most Innovative ── -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.5s" fill="freeze"/>
+    <text x="420" y="37" text-anchor="middle" font-size="13" font-weight="800"
+          fill="#FFD700" font-family="ui-monospace,SFMono-Regular,Consolas,monospace"
+          filter="url(#fg)">★ MOST INNOVATIVE</text>
+    <text x="420" y="57" text-anchor="middle" font-size="8.5"
+          fill="#484860" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">Big Data SD '25</text>
+  </g>
+
+  <!-- ── ITEM 4: People's Choice ── -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.7s" fill="freeze"/>
+    <text x="588" y="37" text-anchor="middle" font-size="13" font-weight="800"
+          fill="#38BDF8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace"
+          filter="url(#fb)">◆ PEOPLE'S CHOICE</text>
+    <text x="588" y="57" text-anchor="middle" font-size="8.5"
+          fill="#484860" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">NASA SpaceApps '23</text>
+  </g>
+
+  <!-- ── ITEM 5: Top 10 ── -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.9s" fill="freeze"/>
+    <text x="756" y="37" text-anchor="middle" font-size="13" font-weight="800"
+          fill="#9CA3AF" font-family="ui-monospace,SFMono-Regular,Consolas,monospace"
+          filter="url(#fs)">● TOP 10</text>
+    <text x="756" y="57" text-anchor="middle" font-size="8.5"
+          fill="#484860" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">TSEC HACKS '24</text>
+  </g>
+</svg>
