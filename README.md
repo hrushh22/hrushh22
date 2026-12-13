@@ -10,7 +10,7 @@
   <a href="mailto:mehtahrushik1@gmail.com"><img src="https://img.shields.io/badge/Email-mehtahrushik1%40gmail.com-1f2328?style=flat-square" alt="Email"></a>
 </p>
 
-🏆 Best Proposal · Snapdragon Multiverse Hackathon 2026 &nbsp;|&nbsp; 🏆 1st Place · AWS × Cal Poly AI Hackathon 2025 &nbsp;|&nbsp; 🏆 Most Innovative · Big Data Hackathon San Diego 2025 &nbsp;|&nbsp; 🚀 Local People's Choice · NASA SpaceApps 2023 &nbsp;|&nbsp; 🏅 Top 10 · TSEC HACKS 2024
+🏆 Best Proposal · Snapdragon Multiverse Hackathon 2026 &nbsp;|&nbsp; 🏆 1st Place · AWS AI Hackathon 2025 &nbsp;|&nbsp; 🏆 Most Innovative · Big Data Hackathon San Diego 2025 &nbsp;|&nbsp; 🚀 Local People's Choice · NASA SpaceApps 2023 &nbsp;|&nbsp; 🏅 Top 10 · TSEC HACKS 2024
 
 I'm a graduate student at San Diego State University (MS Big Data Analytics, May 2027) working on both the research and the engineering side of machine learning. This summer at Qualcomm I replaced RF circuit simulations that took minutes to hours with a neural network of 8,448 parameters that answers in milliseconds. At SDSU I lead the computer vision work for a drone-video traffic safety study and help teach graduate machine learning. On my own time I build LLM systems for legal work, where every fact on screen has to point to the line it came from.
 
