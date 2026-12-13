@@ -88,11 +88,13 @@ What ties it together: I like problems where a model gets checked against someth
       <h4><a href="https://github.com/hrushh22/LabMate">LabMate</a></h4>
       <sub>Best Proposal, Snapdragon Multiverse Hackathon 2026</sub>
       <p>An incident commander for hardware labs that links bench telemetry to CI failures. Four agents detect, investigate with retrieval over past incidents, respond and recover. Its anomaly detector is an Isolation Forest I wrote in plain NumPy so it could run on an Arduino UNO Q.</p>
+      <p><sub>Python · NumPy · LangGraph · RAG · Arduino · Qualcomm AI Hub</sub></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach">PrepPal</a></h4>
       <sub>1st place, AWS x Cal Poly AI Hackathon 2025</sub>
       <p>A mock interview coach. Questions come from the candidate's resume and the job post, a vision model on AWS Bedrock reviews body language from the webcam every 5 seconds, and Amazon Polly reads the questions aloud.</p>
+      <p><sub>Python · AWS Bedrock · Amazon Polly · Claude · React</sub></p>
     </td>
   </tr>
   <tr>
@@ -100,11 +102,13 @@ What ties it together: I like problems where a model gets checked against someth
       <h4><a href="https://github.com/hrushh22/ScholarStack">ScholarStack</a></h4>
       <sub>SDSU graduate course project</sub>
       <p>Turns a job posting into a reference resume with cited sources, using retrieval over 27,000 resume chunks and O*NET occupation profiles. Scored on precision@k and groundedness against TF-IDF and LLM-only baselines.</p>
+      <p><sub>Python · FAISS · LangChain · OpenAI · O*NET API · Streamlit</sub></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/AdithKadam/VoiceLink">VoiceLink</a></h4>
       <sub>Most Innovative, Big Data Hackathon San Diego 2025</sub>
       <p>A voice assistant for people experiencing homelessness. One spoken request returns five nearby shelters, food banks or clinics with addresses, hours and phone numbers. No app or account needed.</p>
+      <p><sub>Python · Whisper · Google Maps API · gTTS · FastAPI</sub></p>
     </td>
   </tr>
 </table>
