@@ -85,21 +85,36 @@ What ties it together: I like problems where a model gets checked against someth
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hrushh22/LabMate">LabMate</a></h4>
-      <sub>Best Proposal, Snapdragon Multiverse Hackathon 2026</sub>
-      <p>An incident commander for hardware labs that links bench telemetry to CI failures. Four agents detect, investigate with retrieval over past incidents, respond and recover. Its anomaly detector is an Isolation Forest I wrote in plain NumPy so it could run on an Arduino UNO Q.</p>
+      <img src="assets/card-labmate.svg" width="100%" alt="LabMate: 4-agent incident commander for hardware labs">
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach">PrepPal</a></h4>
-      <sub>1st place, AWS x Cal Poly AI Hackathon 2025</sub>
-      <p>A mock interview coach. Questions come from the candidate's resume and the job post, a vision model on AWS Bedrock reviews body language from the webcam every 5 seconds, and Amazon Polly reads the questions aloud.</p>
+      <h3><a href="https://github.com/hrushh22/LabMate">LabMate</a> <sup><sub>🏆 Best Proposal · Snapdragon Multiverse Hackathon 2026</sub></sup></h3>
+      <p>An autonomous incident commander for hardware labs. It correlates physical bench anomalies (temperature, humidity) with digital CI failures — events on the same bench within a time window become one incident with a confidence score, not two disconnected alerts. Four LangGraph agents run the lifecycle: detect (Isolation Forest scoring rolling 5/15/60-min sensor windows), investigate (RAG over past Jira tickets and runbooks, returning a grounded answer and a model answer kept visibly separate), respond (dashboard alert, drafted Jira ticket, Slack message, Arduino LED/buzzer), and recover (bounded step-by-step plan for CRITICAL incidents only, self-stops rather than looping). Every external boundary — sensors, LLM, Jira, Slack, actuators — has a mock implementation and a real one behind the same interface; swapping them takes one config flag.</p>
+      <p>The anomaly detector is an Isolation Forest written from scratch in plain NumPy so it can run on an Arduino UNO Q with no ML runtime.</p>
+      <p><sub>LangGraph · FastAPI · pgvector · SSE · Arduino · static frontend (no build step)</sub></p>
+      <p><a href="https://github.com/hrushh22/LabMate">Code</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hrushh22/ScholarStack">ScholarStack</a></h4>
-      <sub>SDSU graduate course project</sub>
-      <p>Turns a job posting into a reference resume with cited sources, using retrieval over 27,000 resume chunks and O*NET occupation profiles. Scored on precision@k and groundedness against TF-IDF and LLM-only baselines.</p>
+      <a href="https://hrushh22.github.io/ScholarStack/"><img src="assets/card-scholarstack.svg" width="100%" alt="ScholarStack: RAG resume reference with cited sources"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hrushh22/ScholarStack">ScholarStack</a> <sup><sub>SDSU BDA 696</sub></sup></h3>
+      <p>Paste a job posting and get back a reference resume built from real resumes of people who held similar roles — every line cites the resume chunk it came from. A rule-based extractor pulls skills from the posting (1,457 skill types from O*NET), MiniLM embeds the title + skills in the browser, and pgvector searches 27,207 chunks from 2,480 real resumes plus 106,291 O*NET occupation vectors. An LLM writes the resume using only retrieved evidence and must cite chunk IDs for every line; uncited chunks are discarded. MiniLM runs in-browser at 0.8 ms per query; HNSW search over 106K vectors takes 0.25 ms and finds 99.1% of the same top-10 as exact search.</p>
+      <p>Groundedness (lines backed by retrieved resumes): ScholarStack <strong>84.6%</strong> vs same LLM with no retrieval <strong>55.6%</strong>. Retrieval doubles "backed with nothing invented" (33.4% vs 15.6%) — without it the LLM fabricates numbers like "a 20% reduction in month-end close time" that no source supports.</p>
+      <p><sub>MiniLM · pgvector · FAISS · HNSW · Groq · O*NET · Supabase</sub></p>
+      <p><a href="https://hrushh22.github.io/ScholarStack/">Live demo</a> · <a href="https://github.com/hrushh22/ScholarStack">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach">PrepPal</a></h4>
+      <sub>1st place, AWS x Cal Poly AI Hackathon 2025</sub>
+      <p>A mock interview coach. Questions come from the candidate's resume and the job post, a vision model on AWS Bedrock reviews body language from the webcam every 5 seconds, and Amazon Polly reads the questions aloud.</p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/AdithKadam/VoiceLink">VoiceLink</a></h4>
