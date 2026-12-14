@@ -49,7 +49,7 @@ What ties it together: I like problems where a model gets checked against someth
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hrushh22.github.io/ClearCase/"><img src="https://raw.githubusercontent.com/hrushh22/ClearCase/main/docs/demo.gif" width="100%" alt="ClearCase demo: a case dashboard where every number links to the page it came from"></a>
+      <a href="https://hrushh22.github.io/ClearCase/"><img src="assets/card-clearcase.svg" width="100%" alt="ClearCase: pipeline card showing Clio OAuth → OCR → LLM agents → cited dashboard"></a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/hrushh22/ClearCase">ClearCase</a></h3>
