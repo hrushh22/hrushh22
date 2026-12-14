@@ -91,24 +91,24 @@ What ties it together: I like problems where a model gets checked against someth
       <p><sub>Python · NumPy · LangGraph · RAG · Arduino · Qualcomm AI Hub</sub></p>
     </td>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/hrushh22/infercert-agent">InferCert Agent</a></h4>
+      <sub>SDSU research · private</sub>
+      <p>A jamming-resilient radio link where lost packets are filled in by a generative model before being handed up. A local LLM agent (Qwen3.5-4B, 4-bit, no API) reads the link status and jammer type as JSON and decides which packets to re-request, matching a hand-coded rule across 8 transmission schemes and 9 jammer types with 0% invalid responses.</p>
+      <p><sub>Qwen3.5-4B · LoRA · mlx-lm · mlx-vlm · MCP · Python</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/hrushh22/SDSU-AI-Interview-Coach">PrepPal</a></h4>
       <sub>1st place, AWS x Cal Poly AI Hackathon 2025</sub>
       <p>A mock interview coach. Questions come from the candidate's resume and the job post, a vision model on AWS Bedrock reviews body language from the webcam every 5 seconds, and Amazon Polly reads the questions aloud.</p>
       <p><sub>Python · AWS Bedrock · Amazon Polly · Claude · React</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/hrushh22/ScholarStack">ScholarStack</a></h4>
       <sub>SDSU graduate course project</sub>
       <p>Turns a job posting into a reference resume with cited sources, using retrieval over 27,000 resume chunks and O*NET occupation profiles. Scored on precision@k and groundedness against TF-IDF and LLM-only baselines.</p>
       <p><sub>Python · FAISS · LangChain · OpenAI · O*NET API · Streamlit</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/AdithKadam/VoiceLink">VoiceLink</a></h4>
-      <sub>Most Innovative, Big Data Hackathon San Diego 2025</sub>
-      <p>A voice assistant for people experiencing homelessness. One spoken request returns five nearby shelters, food banks or clinics with addresses, hours and phone numbers. No app or account needed.</p>
-      <p><sub>Python · Whisper · Google Maps API · gTTS · FastAPI</sub></p>
     </td>
   </tr>
 </table>
@@ -128,11 +128,11 @@ What ties it together: I like problems where a model gets checked against someth
 
 ## Publications
 
-- **From Conversations to Insights: A Multimodal Approach to Discussion Summarization.** P. K. Singh, N. Kumar, **H. Mehta**, S. Saha. *ICDAR 2025* (CORE A), pp. 373-391. [Paper](https://link.springer.com/chapter/10.1007/978-3-032-04614-7_21)
-- **Zero-Knowledge Enhanced Adaptation Learning (ZEAL): A Framework for Verifiable Model Adaptation.** D. Panchal, **H. Mehta**, P. Shetty, P. Kanani, D. Sankhe, R. Kumar. *ICICCT 2025*. [Paper](https://link.springer.com/chapter/10.1007/978-3-032-04312-2_31)
-- **Smart Bins, Smarter Cities: IoT-Driven Waste Collection with Real-Time Sensing and Methane Mapping.** **H. Mehta**, V. Deriya, D. Sankhe, P. Kanani, G. Pandya, V. Shelke. *Mathematical Modelling of Engineering Problems* 12(6), 2025. [Paper](https://www.iieta.org/journals/mmep/paper/10.18280/mmep.120626)
-- **BotLand: Tailoring LLaMA Language Model for Customised Chat.** A. Shah, Y. Shah, **H. Mehta**, D. Panchal, S. Dhekane. *Grenze International Journal of Engineering and Technology* 11, 2025.
-- **Benchmarking Large Language Models: A Comprehensive Comparison of Architectures and Their Implications.** A. Shah, Y. Shah, **H. Mehta**, D. Panchal, N. Patil, D. Patil. *Congress on Smart Computing Technologies 2024*, pp. 615-634. [Paper](https://link.springer.com/chapter/10.1007/978-981-96-6250-0_42)
+- **From Conversations to Insights: A Multimodal Approach to Discussion Summarization.** *ICDAR 2025* (CORE A), pp. 373-391. [Paper](https://link.springer.com/chapter/10.1007/978-3-032-04614-7_21)
+- **Zero-Knowledge Enhanced Adaptation Learning (ZEAL): A Framework for Verifiable Model Adaptation.** *ICICCT 2025*. [Paper](https://link.springer.com/chapter/10.1007/978-3-032-04312-2_31)
+- **Smart Bins, Smarter Cities: IoT-Driven Waste Collection with Real-Time Sensing and Methane Mapping.** *Mathematical Modelling of Engineering Problems* 12(6), 2025. [Paper](https://www.iieta.org/journals/mmep/paper/10.18280/mmep.120626)
+- **BotLand: Tailoring LLaMA Language Model for Customised Chat.** *Grenze International Journal of Engineering and Technology* 11, 2025.
+- **Benchmarking Large Language Models: A Comprehensive Comparison of Architectures and Their Implications.** *Congress on Smart Computing Technologies 2024*, pp. 615-634. [Paper](https://link.springer.com/chapter/10.1007/978-981-96-6250-0_42)
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=kSepaYwAAAAJ).
 
