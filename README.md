@@ -44,7 +44,7 @@ What ties it together: I like problems where a model gets checked against someth
       <p>A full recommender-system research stack trained on Amazon Reviews 2023. A two-tower encoder retrieves up to 200 candidates from 1.6&nbsp;M items in under 0.1&nbsp;ms (HNSW, recall@100&nbsp;&#8805;&nbsp;94%), a DCN-v2 cross-network ranker scores them with 16 features, and the whole forward pass runs in-browser with ONNX Runtime. TIGER semantic-ID generative retrieval and SASRec sequential baselines complete a pre-registered Q1/Q2 comparison with a held-out A/B replay.</p>
       <p>Holdout A/B replay (26,700 users, locked): two-stage hit@10 <strong>+33%</strong> over SASRec, Δ = 0.0138 [0.0093, 0.0183], p = 1.8 × 10⁻⁹. Validation NDCG@10 <strong>0.034</strong> (+52% over SASRec baseline).</p>
       <p><sub>PyTorch &middot; FAISS &middot; ONNX Runtime Web &middot; Amazon Reviews 2023</sub></p>
-      <p><a href="https://github.com/hrushh22/Nextplay">Code</a></p>
+      <p><a href="https://hrushh22.github.io/Nextplay">Live demo</a> · <a href="https://github.com/hrushh22/Nextplay">Code</a></p>
     </td>
   </tr>
   <tr>
