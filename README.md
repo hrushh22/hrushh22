@@ -75,7 +75,7 @@ What ties it together: I like problems where a model gets checked against someth
       <img src="assets/card-infercert.svg" width="100%" alt="InferCert: jamming-resilient wireless link with LLM agent and LoRA-fine-tuned VLM">
     </td>
     <td width="50%" valign="top">
-      <h3>InferCert <sup><sub>SDSU research · in progress</sub></sup></h3>
+      <h3>InferCert <sup><sub>SDSU research · private</sub></sup></h3>
       <p>A jamming-resilient radio link where lost packets are filled in by a generative model before being handed up. A local LLM agent (Qwen3.5-4B, 4-bit, no API) reads the link status and jammer type as JSON and decides which packets to re-request, matching a hand-coded rule across 8 transmission schemes and 9 jammer types with 0% invalid responses. A LoRA-fine-tuned VLM reads the rebuilt frames and returns drone position with an explicit field for whether the evidence was received or inferred, reaching 82.3% hit rate on held-out frames, matching a CenterNet baseline.</p>
       <p><sub>Qwen3.5-4B · LoRA · mlx-lm · mlx-vlm · MCP · Python</sub></p>
     </td>
@@ -91,8 +91,8 @@ What ties it together: I like problems where a model gets checked against someth
       <p><sub>Python · NumPy · LangGraph · RAG · Arduino · Qualcomm AI Hub</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4>InferCert Agent</h4>
-      <sub>SDSU research · in progress</sub>
+      <h4><a href="https://github.com/hrushh22/infercert-agent">InferCert Agent</a></h4>
+      <sub>SDSU research · private</sub>
       <p>A jamming-resilient radio link where lost packets are filled in by a generative model before being handed up. A local LLM agent (Qwen3.5-4B, 4-bit, no API) reads the link status and jammer type as JSON and decides which packets to re-request, matching a hand-coded rule across 8 transmission schemes and 9 jammer types with 0% invalid responses.</p>
       <p><sub>Qwen3.5-4B · LoRA · mlx-lm · mlx-vlm · MCP · Python</sub></p>
     </td>
