@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 380" width="100%">
+  <defs>
+    <pattern id="g" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.65" fill="#21262D"/>
+    </pattern>
+    <marker id="ah" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto">
+      <polygon points="0 0.5,5 2.5,0 4.5" fill="#30363D"/>
+    </marker>
+  </defs>
+
+  <rect width="460" height="380" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="37" width="458" height="342" fill="url(#g)"/>
+
+  <!-- window bar -->
+  <rect width="460" height="37" rx="8" fill="#161B22"/>
+  <rect y="23" width="460" height="14" fill="#161B22"/>
+  <circle cx="20" cy="18" r="5" fill="#FF5F57"/>
+  <circle cx="36" cy="18" r="5" fill="#FEBC2E"/>
+  <circle cx="52" cy="18" r="5" fill="#28C840"/>
+  <text x="68" y="22" font-size="11" fill="#8B949E" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">~/skyroute</text>
+  <circle cx="430" cy="18" r="4" fill="#2DD4BF"/>
+  <circle cx="430" cy="18" r="4" fill="none" stroke="#2DD4BF" stroke-width="1.5">
+    <animate attributeName="r" values="4;10;4" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.7;0;0.7" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+
+  <text x="18" y="55" font-size="8" fill="#2DD4BF" font-weight="700" letter-spacing="1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">DRONE DELIVERY ROUTING · REINFORCEMENT LEARNING</text>
+  <text x="18" y="76" font-size="24" fill="#E6EDF3" font-weight="800" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">SkyRoute</text>
+  <text x="18" y="94" font-size="10.5" fill="#8B949E"  font-family="ui-monospace,SFMono-Regular,Consolas,monospace">routes that respect battery, wind, deadlines, no-fly zones</text>
+  <line x1="18" y1="103" x2="442" y2="103" stroke="#21262D" stroke-width="1"/>
+  <path id="fp" d="M118,132 L442,132" fill="none"/>
+  <rect x="18" y="111" width="100" height="42" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="68.0" y="126" font-size="8" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">stops + zones</text>
+  <text x="68.0" y="140" font-size="8" fill="#2DD4BF" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">wind · payload</text>
+  <rect x="136" y="111" width="130" height="42" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="201.0" y="126" font-size="8" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">transformer policy</text>
+  <text x="201.0" y="140" font-size="8" fill="#2DD4BF" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">POMO · REINFORCE</text>
+  <rect x="284" y="111" width="158" height="42" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="363.0" y="126" font-size="8" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">exact checker</text>
+  <text x="363.0" y="140" font-size="8" fill="#3FB950" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">66 / 66 feasible</text>
+  <line x1="118" y1="132" x2="134" y2="132" stroke="#30363D" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="266" y1="132" x2="282" y2="132" stroke="#30363D" stroke-width="1.5" marker-end="url(#ah)"/>
+  <circle r="3.5" fill="#2DD4BF" opacity="0"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0s"><mpath xlink:href="#fp"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="2.4s" repeatCount="indefinite" begin="0s"/></circle>
+  <circle r="3.5" fill="#2DD4BF" opacity="0"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.8s"><mpath xlink:href="#fp"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur="2.4s" repeatCount="indefinite" begin="0.8s"/></circle>
+  <line x1="18" y1="162" x2="442" y2="162" stroke="#21262D" stroke-width="1"/>
+  <text x="18" y="176" font-size="8" fill="#8B949E" letter-spacing="0.5" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">FLIGHT TIME SAVED VS PyVRP (10 s) · HELD-OUT INSTANCES</text>
+  <text x="18" y="195" font-size="10" fill="#E6EDF3"  font-family="ui-monospace,SFMono-Regular,Consolas,monospace">50 stops, uniform</text>
+  <rect x="192" y="184" width="180" height="13" rx="2" fill="#21262D"/>
+  <rect x="192" y="184" width="88.2" height="13" rx="2" fill="#2DD4BF"><animate attributeName="width" from="0" to="88.2" dur="0.8s" begin="0.3s" fill="freeze"/></rect>
+  <text x="380" y="195" font-size="10" fill="#2DD4BF" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">4.9%</text>
+  <text x="18" y="214" font-size="10" fill="#E6EDF3"  font-family="ui-monospace,SFMono-Regular,Consolas,monospace">50 stops, clustered</text>
+  <rect x="192" y="203" width="180" height="13" rx="2" fill="#21262D"/>
+  <rect x="192" y="203" width="172.8" height="13" rx="2" fill="#3FB950"><animate attributeName="width" from="0" to="172.8" dur="0.8s" begin="0.5s" fill="freeze"/></rect>
+  <text x="380" y="214" font-size="10" fill="#3FB950" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">9.6%</text>
+  <text x="18" y="233" font-size="10" fill="#E6EDF3"  font-family="ui-monospace,SFMono-Regular,Consolas,monospace">100 stops, uniform</text>
+  <rect x="192" y="222" width="180" height="13" rx="2" fill="#21262D"/>
+  <rect x="192" y="222" width="75.6" height="13" rx="2" fill="#2DD4BF"><animate attributeName="width" from="0" to="75.6" dur="0.8s" begin="0.7s" fill="freeze"/></rect>
+  <text x="380" y="233" font-size="10" fill="#2DD4BF" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">4.2%</text>
+  <text x="18" y="252" font-size="10" fill="#E6EDF3"  font-family="ui-monospace,SFMono-Regular,Consolas,monospace">100 stops, clustered</text>
+  <rect x="192" y="241" width="180" height="13" rx="2" fill="#21262D"/>
+  <rect x="192" y="241" width="120.6" height="13" rx="2" fill="#2DD4BF"><animate attributeName="width" from="0" to="120.6" dur="0.8s" begin="0.9s" fill="freeze"/></rect>
+  <text x="380" y="252" font-size="10" fill="#2DD4BF" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">6.7%</text>
+  <line x1="18" y1="264" x2="442" y2="264" stroke="#21262D" stroke-width="1"/>
+  <line x1="156" y1="272" x2="156" y2="326" stroke="#21262D" stroke-width="1"/>
+  <line x1="304" y1="272" x2="304" y2="326" stroke="#21262D" stroke-width="1"/>
+  <text x="87" y="302" font-size="24" fill="#3FB950" font-weight="800" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">4-10%</text>
+  <text x="87" y="318" font-size="9" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">less flight time</text>
+  <text x="230" y="302" font-size="24" fill="#E6EDF3" font-weight="800" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">~0.2 s</text>
+  <text x="230" y="318" font-size="9" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">to plan 50 stops</text>
+  <text x="373" y="302" font-size="24" fill="#E6EDF3" font-weight="800" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">66/66</text>
+  <text x="373" y="318" font-size="9" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">plans feasible</text>
+  <line x1="18" y1="330" x2="442" y2="330" stroke="#21262D" stroke-width="1"/>
+  <rect x="18" y="339" width="54" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="45.2" y="352" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">PyTorch</text>
+  <rect x="78" y="339" width="39" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="97.4" y="352" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">POMO</text>
+  <rect x="123" y="339" width="39" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="142.4" y="352" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">ONNX</text>
+  <rect x="168" y="339" width="44" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="190.0" y="352" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">PyVRP</text>
+  <rect x="218" y="339" width="60" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="247.8" y="352" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">OR-Tools</text>
+  <rect x="284" y="339" width="91" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="329.4" y="352" font-size="8.5" fill="#8B949E" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">QGroundControl</text>
+  <line x1="18" y1="364" x2="442" y2="364" stroke="#21262D" stroke-width="0.8"/>
+  <text x="18" y="373" font-size="7" fill="#484F58"  font-family="ui-monospace,SFMono-Regular,Consolas,monospace">one checker scores every method · simplified physics, not flight-tested · trained at 50 stops</text>
+</svg>
