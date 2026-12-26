@@ -58,6 +58,7 @@ I work on both the research and the engineering side of machine learning. I trai
 | Project | In one line | Links |
 |---|---|---|
 | **HoldingsAlpha** | Preregistered crypto research: volatility forecast loss 15.5% below HAR | [Demo](https://hrushh22.github.io/HoldingsAlpha/demo.html) · [Code](https://github.com/hrushh22/HoldingsAlpha) |
+| **Hotpath** | GPU kernels and a llama.cpp tuner: 4-bit multiply 1.5x to 1.6x as fast as bitsandbytes | [Demo](https://hrushh22.github.io/Hotpath/) · [Code](https://github.com/hrushh22/Hotpath) |
 | **LabMate** | 🏆 Agents that link lab sensor readings to CI failures (team) | [Demo](https://hrushh22.github.io/LabMate/) · [Code](https://github.com/hrushh22/LabMate) |
 | **PrepPal** | 🏆 Mock interview coach with voice and body-language feedback (team) | [Code](https://github.com/hrushh22/SDSU-AI-Interview-Coach) |
 | **Connect** | Chat and video calls: 3,000 messages, 366 cut connections, none lost | [Demo](https://hrushh22.github.io/Connect-Real-time-Communication-Platform/) · [Code](https://github.com/hrushh22/Connect-Real-time-Communication-Platform) |
